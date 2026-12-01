@@ -1,0 +1,79 @@
+apply plugin: 'com.android.application'
+
+// URL del servidor (API PHP en Docker, ver carpeta server/).
+// Por defecto: el PC visto desde el emulador (10.0.2.2), puerto 8090.
+// Para un movil real, anade en local.properties:  server.url=http://IP_DE_TU_PC:8090/millaerea/
+def localProps = new Properties()
+def localPropsFile = rootProject.file('local.properties')
+if (localPropsFile.exists()) {
+    localPropsFile.withInputStream { localProps.load(it) }
+}
+def serverUrl = localProps.getProperty('server.url', 'http://10.0.2.2:8090/millaerea/')
+
+// Clave de Google Maps (Maps SDK for Android). No se guarda en el codigo:
+// anade en local.properties la linea  MAPS_API_KEY=tu_clave
+def mapsApiKey = localProps.getProperty('MAPS_API_KEY', '')
+
+// Datos de firma (opcionales) en keystore.properties
+def keystorePropsFile = rootProject.file('keystore.properties')
+def keystoreProps = new Properties()
+if (keystorePropsFile.exists()) {
+    keystorePropsFile.withInputStream { keystoreProps.load(it) }
+}
+
+android {
+    namespace 'com.wezen.rigel.controldevuelo'
+
+    // Firma de la version de publicacion (opcional). Los datos se leen de keystore.properties,
+    // que no se sube al repositorio (ver keystore.properties.example).
+    signingConfigs {
+        if (keystorePropsFile.exists()) {
+            config {
+                keyAlias keystoreProps['keyAlias']
+                keyPassword keystoreProps['keyPassword']
+                storeFile file(keystoreProps['storeFile'])
+                storePassword keystoreProps['storePassword']
+            }
+        }
+    }
+    // La app usa Apache HttpClient (org.apache.http), retirado del SDK en API 23
+    useLibrary 'org.apache.http.legacy'
+    compileSdk 35
+    defaultConfig {
+        applicationId "com.wezen.rigel.controldevuelo"
+        minSdkVersion 21
+        // Se mantiene el target original (<23): permisos concedidos al instalar,
+        // ya que el codigo no los pide en tiempo de ejecucion.
+        targetSdkVersion 20
+        versionName '3'
+        testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
+        versionCode 7
+        multiDexEnabled true
+        buildConfigField "String", "SERVER_URL", "\"${serverUrl}\""
+        manifestPlaceholders = [MAPS_API_KEY: mapsApiKey]
+    }
+    buildFeatures {
+        buildConfig true
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
+
+dependencies {
+    androidTestImplementation('com.android.support.test.espresso:espresso-core:2.2.2', {
+        exclude group: 'com.android.support', module: 'support-annotations'
+    })
+    implementation 'com.android.support:appcompat-v7:24.2.1'
+    implementation 'com.android.support:design:24.2.1'
+    implementation 'com.google.android.gms:play-services-maps:10.2.0'
+    testImplementation 'junit:junit:4.12'
+    implementation files('src/jexcelapi_2_6_12/jexcelapi/jxl.jar')
+}

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>vuelo.kml</name>
+	<StyleMap id="m_ylw-pushpin">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#s_ylw-pushpin</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#s_ylw-pushpin_hl</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="s_ylw-pushpin">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Style id="s_ylw-pushpin_hl">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Folder>
+		<name>vuelo</name>
+		<open>1</open>
+		<Placemark>
+			<name>Marca de posición sin título</name>
+			<LookAt>
+				<longitude>-2.473333285652091</longitude>
+				<latitude>41.82989169957602</latitude>
+				<altitude>0</altitude>
+				<heading>-0.4482053857191817</heading>
+				<tilt>8.858090268908503</tilt>
+				<range>2892.944157202071</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-2.482985005661229,41.82742635810833,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Marca de posición sin título</name>
+			<LookAt>
+				<longitude>-2.469841937643241</longitude>
+				<latitude>41.82786059499069</latitude>
+				<altitude>0</altitude>
+				<heading>-0.6586531398894002</heading>
+				<tilt>2.278816233667806</tilt>
+				<range>4229.931469983078</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-2.473151468323148,41.82134930788467,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Marca de posición sin título</name>
+			<LookAt>
+				<longitude>-2.469841937643241</longitude>
+				<latitude>41.82786059499069</latitude>
+				<altitude>0</altitude>
+				<heading>-0.6586531398894002</heading>
+				<tilt>2.278816233667806</tilt>
+				<range>4229.931469983078</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-2.474966807674069,41.82667524947391,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Marca de posición sin título</name>
+			<LookAt>
+				<longitude>-2.473224486551492</longitude>
+				<latitude>41.82382408526528</latitude>
+				<altitude>0</altitude>
+				<heading>-0.448134067906812</heading>
+				<tilt>8.861372900958859</tilt>
+				<range>4665.637930765138</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#m_ylw-pushpin</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-2.483646817576919,41.83299314737792,0</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>

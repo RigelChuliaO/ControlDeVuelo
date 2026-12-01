@@ -1,0 +1,28 @@
+# --- Android Studio / Gradle ---
+*.iml
+.gradle
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# --- Configuracion local y secretos (no se suben) ---
+# local.properties: ruta del SDK, clave de Google Maps (MAPS_API_KEY) y server.url
+/local.properties
+# Datos de firma de la version de publicacion (ver keystore.properties.example)
+keystore.properties
+*.jks
+*.keystore
+# Credenciales de la base de datos del servidor Docker (ver server/.env.example)
+server/.env
+
+# --- Binarios ---
+*.apk
+*.aab
+*.rar
+*.zip
+
+# --- Capturas y archivos temporales de las pruebas ---
+captura_*

@@ -1,0 +1,12 @@
+<resources>
+    <!--
+    La clave de Google Maps ya NO se guarda aqui (antes estaba escrita en este archivo).
+    Ahora se lee de local.properties (no se sube al repositorio):
+
+        MAPS_API_KEY=tu_clave
+
+    app/build.gradle la pasa al AndroidManifest.xml con manifestPlaceholders (MAPS_API_KEY).
+    Esta cadena ya no se usa; se conserva vacia para no cambiar la estructura del proyecto.
+    -->
+    <string name="google_maps_key" templateMergeStrategy="preserve" translatable="false"></string>
+</resources>

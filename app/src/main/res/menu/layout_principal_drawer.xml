@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_inicio"
+            android:icon="@mipmap/icono_licencia_24"
+            android:title="Inicio" />
+        <item
+            android:id="@+id/nav_vuelo"
+            android:title="Vuelo"
+            android:icon="@mipmap/vuelo_icono" />
+        <item
+            android:id="@+id/nav_lista_vuelos"
+            android:icon="@mipmap/lista_icono"
+            android:title="Lista de Vuelos" />
+
+        <item
+            android:id="@+id/nav_licecnicia"
+            android:icon="@mipmap/icono_licencia_200"
+            android:title="Licencia" />
+
+        <item
+            android:id="@+id/nav_regitro_vuelos"
+            android:icon="@mipmap/icono_licencia_200"
+            android:title="Registro" />
+    </group>
+
+    <!--<item
+        android:title="">
+        <menu>
+            <item
+                android:id="@+id/nav_licecnicia"
+                android:title="Licencia"
+                android:actionLayout="@drawable/icono_licenciap" />
+            <item
+                android:id="@+id/nav_send"
+                android:icon="@drawable/ic_menu_send"
+                android:title="Send" />
+        </menu>
+    </item>-->
+
+</menu>
