@@ -36,7 +36,7 @@ Otros cambios necesarios en la configuración:
 
 ## 2. Servidor nuevo con Docker
 
-El servidor original ya no existe, así que la app no podía validar la licencia ni enviar vuelos. Se ha creado en `server/` un servidor de pruebas que simula el original:
+El servidor original (PHP + MySQL) ya no existe, así que la app no podía validar la licencia ni enviar vuelos. Se ha creado en `server/` un servidor de pruebas que simula el original:
 
 - **Docker Compose** con tres contenedores: `web` (PHP 8.2 + Apache), `db` (MariaDB 11) y `phpMyAdmin`.
 - **Esquema de la base de datos reconstruido** a partir de las consultas de los PHP originales, porque no había ninguna copia SQL. Tablas: `licencias`, `horasdevuelo`, `camposvuelo`.

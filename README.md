@@ -146,7 +146,7 @@ server.url=http://IP_DE_TU_PC:8090/millaerea/
 El código de la app se ha mantenido prácticamente igual que en 2017. Los cambios han sido:
 
 - **Compilación**: migración de Gradle 3.3 / AGP 2.3 a Gradle 8.13 / AGP 8.13 y compileSdk 35, sin cambiar la lógica de la app.
-- **Servidor nuevo**: el original ya no existe y su código PHP no funciona en PHP 8. Se ha reconstruido el esquema de la base de datos a partir de las consultas (no había copia SQL) y se han reescrito los endpoints con consultas preparadas, respetando los mismos parámetros y respuestas. Se ha adaptado la codificación de texto (la app trabaja en ISO-8859-1).
+- **Servidor nuevo**: el original (PHP + MySQL) ya no existe y su código PHP no funciona en PHP 8. Se ha reconstruido el esquema de la base de datos a partir de las consultas (no había copia SQL) y se han reescrito los endpoints con consultas preparadas, respetando los mismos parámetros y respuestas. Se ha adaptado la codificación de texto (la app trabaja en ISO-8859-1).
 - **Configuración fuera del código**: la URL del servidor (`BuildConfig.SERVER_URL`), la clave de Google Maps (`manifestPlaceholders`) y los datos de firma (`keystore.properties`) se leen de archivos locales que no se suben.
 - **Datos personales retirados**: el correo de contacto del cliente se ha sustituido en los mensajes de la app.
 
