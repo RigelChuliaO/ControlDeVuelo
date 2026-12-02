@@ -16,6 +16,10 @@ App Android para que pilotos e instructores registren sus vuelos desde el móvil
 | **Registro de rutas** | **Ruta en Google Maps** | | |
 | <img src="docs/screenshots/09_registro.png" width="200"> | <img src="docs/screenshots/14_mapa.png" width="200"> | | |
 
+**Informe Excel** generado por la app desde la pantalla Registro (contenido de las dos hojas de `informe.xls`, dibujado a partir del archivo real; no es una captura de Excel):
+
+<img src="docs/screenshots/15_informe_excel.png" width="860">
+
 **Servidor de pruebas (Docker):**
 
 | Contenedores | Peticiones de la app en el registro de Apache |
